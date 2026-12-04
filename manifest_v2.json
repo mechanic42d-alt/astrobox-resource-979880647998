@@ -1,0 +1,47 @@
+{
+  "item": {
+    "id": "979880647998",
+    "restype": "watchface",
+    "name": "数字跑步机",
+    "description": "四个会跑步的数字组成当前时间。它们跑在传送带上，旧数字退场时，新数字会跑回来接上。\n\n【怎么看】顶部显示日期和档位点，中间用两排数字显示小时与分钟，底部点阵显示电量。亮屏跟随系统时间，支持 12/24 小时显示。息屏时改为简洁的时间显示。\n【怎么玩】点右上 ＋ 加速，左上 － 减速，一共五档。高档时部分数字会冒汗或失去平衡。轻点可互动的数字会触发摔倒，上排滑落有时会带起连锁碰撞，随后数字自己跑回。数字 1 和 7 正常跑步，少了摔倒和冒汗动作。分钟或小时更新时，会变化的数字滑出，再由新数字接棒。\n【退出与安装】回到普通表盘状态后，使用手环的系统手势或长按切换。使用下单的爱发电账号绑定 AstroBox，并选对手环型号。遇到激活或安装问题，欢迎私信 Kidming 准确型号和提示截图；体验反馈也欢迎联系。\n\nDigit Treadmill turns the current time into four runners. The date and pace markers sit at the top, and the battery dots sit at the bottom. Tap ＋ or － to change among five speeds. Certain digits can stumble or bump into the row below, then run back. New digits take over as the time changes. A simplified time display is available when the screen is off.",
+    "preview": [
+      "media/treadmill-detail-01.webp",
+      "media/treadmill-detail-02.webp",
+      "media/treadmill-detail-03.webp"
+    ],
+    "icon": "media/treadmill-icon.webp",
+    "cover": "media/treadmill-cover.jpg",
+    "author": [
+      {
+        "name": "914173667",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.20",
+      "file_name": "downloads/treadmill.bin",
+      "versionCode": 65556
+    },
+    "xmb10nfc": {
+      "version": "1.0.20",
+      "file_name": "downloads/treadmill.bin",
+      "versionCode": 65556
+    },
+    "xmb11": {
+      "version": "1.0.20",
+      "file_name": "downloads/treadmill.bin",
+      "versionCode": 65556
+    },
+    "xmb11nfc": {
+      "version": "1.0.20",
+      "file_name": "downloads/treadmill.bin",
+      "versionCode": 65556
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
